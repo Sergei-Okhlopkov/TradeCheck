@@ -1,0 +1,15 @@
+:root {
+  --color-bg: #0b1120;
+  --color-bg-elevated: #111827;
+  --color-bg-muted: #1f2937;
+  --color-border: #374151;
+  --color-text: #f9fafb;
+  --color-text-muted: #9ca3af;
+  --color-accent: #22c55e;
+  --color-accent-hover: #16a34a;
+  --color-loss: #ef4444;
+  --color-profit: #22c55e;
+  --radius: 10px;
+  --font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Cascadia Code', 'Consolas', monospace;
+}
